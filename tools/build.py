@@ -26,8 +26,9 @@ FORSALE=[ # image, title, details, status, own page, price
  ('sacred-saint-carlos-acutis','Saint Carlos Acutis','5 × 7 in. · oil on canvas',AV,'saint-carlos-acutis',None),
  ('sacred-agony-in-the-garden','Agony in the Garden','Oil on canvas',AV,None,None),
  ('sacred-saint-joseph-icon','Saint Joseph Icon','Original painting',AV,None,None),
- ('nature-apple-blossoms','Apple Blossoms','48 × 36 in. · oil painting',AV,None,None),
- ('nature-bloom','Bloom','40 × 30 in. · oil painting',AV,None,None),
+ ('nature-apple-blossoms','Apple Blossoms (large)','Oil painting · ask me for the size',AV,None,None),
+ ('nature-bloom','Bloom','Oil painting · ask me for the size',AV,None,None),
+ ('nature-apple-blossoms-square','Apple Blossoms (square)','24 × 24 in. · oil painting',AV,None,None),
  ('nature-iris','Iris','40 × 30 in. · oil painting',AV,None,None)]
 SALE=lambda k:[p for p in FORSALE if p[0].startswith(k)]
 SACRED=[ # image, title, size, status, own page
@@ -46,8 +47,8 @@ SACRED=[ # image, title, size, status, own page
  ('sacred-crucifixion-icon','Crucifixion Icon','',None,None),('sacred-padre-pio','Saint Padre Pio','',None,None),
  ('sacred-child-in-prayer','Child in Prayer','',None,None),('sacred-priest','Portrait of a Priest','',None,None)]
 NATURE=[
- ('Blossoms and Flowers',[('nature-apple-blossoms','Apple Blossoms','48 × 36 in.',AV),('nature-bloom','Bloom','40 × 30 in.',AV),('nature-iris','Iris','40 × 30 in.',AV),
-  ('nature-spring-comes-quietly','Spring Comes Quietly','30 × 30 in.',None),('nature-blossoms-2','Blossoms II','40 × 30 in.',None),('nature-apple-blossoms-square','Apple Blossoms','24 × 24 in.',None),
+ ('Blossoms and Flowers',[('nature-apple-blossoms','Apple Blossoms (large)','',AV),('nature-bloom','Bloom','',AV),('nature-iris','Iris','40 × 30 in.',AV),
+  ('nature-spring-comes-quietly','Spring Comes Quietly','30 × 30 in.',None),('nature-blossoms-2','Blossoms II','40 × 30 in.',None),('nature-apple-blossoms-square','Apple Blossoms (square)','24 × 24 in.',AV),
   ('nature-stronger-together','Stronger Together','24 × 30 in.',None),('nature-love-always','Love Always','24 × 30 in.',None),('nature-be-true','Be True','24 × 18 in.',None),
   ('nature-for-you','For You','',None),('nature-blue-poppy','Fairy Flower','',SO),('nature-midnight-lullaby','Midnight Lullaby','',SO)]),
  ('Lake, Sky and Forest',[('nature-the-deeps','The Deeps','40 × 30 in.',SO),('nature-forest-stream','Forest Stream','',None),('nature-clouds-over-the-lake','Clouds over the Lake','',None),
